@@ -19,7 +19,7 @@ and modified it to fit our digit display and launch button. 🦾
 
 Inside this housing, we put an Arduino UNO R3 (whose source code is attached in this repo), a 5V relay, and a breadboard to connect everything together. 🎛️
 
-We initially used a 9V battery, however, it did not provide enough current to heat up the igniters for the B4-4 engines. Instead, we used a 5V relay and a 11.1 LiPo battery to adequately power the launcher and have a successful launch. 🔋
+We initially used a 9V battery, however, it did not provide enough current to heat up the igniters for the B4-4 engines. Instead, we used a 5V relay and a 11.1 LiPo battery to adequately power the launcher and successfully launch our rocket! 🔋
 
 On the back side of the launcher, we originally set up a 9V adapter, however, we are working on installing a LiPo adapter instead. 🫡
 
