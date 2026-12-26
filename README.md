@@ -25,6 +25,6 @@ On the back side of the launcher, we originally set up a 9V adapter, however, we
 
 This is the culmination of several months of hard work and we couldn't be prouder of the end product! Enjoy!
 
-Made by Susel Munoz, Amanda Garcell, Vanesa Ramirez, and Thomas Lilchin with much love 🫶.
+Made by Susel Munoz, Amanda Garcell, Vanesa Ramirez, and Thomas Lilchin with much love!
 
 Thank you to Rene Martinez-Celorio, Erick Licona, and everyone else who helped make this project possible. 
