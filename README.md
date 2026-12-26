@@ -15,11 +15,11 @@ For our model rocket, we used an Estes Der Red Max rocket paired with Estes B4-4
 We had previously used an Estes Alpha III and Estes C6-5 engines - but we lost the rocket twice because of the incredible height it gained 😅.
 
 Now for our launcher, we sourced this 3D model from Thingiverse: https://www.thingiverse.com/thing:4412973
-and modified it to fit our digit display and launch button. 🛠️
+and modified it to fit our digit display and launch button. 🦾
 
-Inside this housing, we put an Arduino UNO R3 (whose source code is attached in this repo), a 5V relay, and a breadboard to connect everything together. 
+Inside this housing, we put an Arduino UNO R3 (whose source code is attached in this repo), a 5V relay, and a breadboard to connect everything together. 🎛️
 
-We initially used a 9V battery, however, it did not provide enough current to heat up the igniters for the B4-4 engines. Instead, we used a 5V relay and a 11.1 LiPo battery to adequately power the launcher and have a successful launch. 🦾
+We initially used a 9V battery, however, it did not provide enough current to heat up the igniters for the B4-4 engines. Instead, we used a 5V relay and a 11.1 LiPo battery to adequately power the launcher and have a successful launch. 🔋
 
 On the back side of the launcher, we originally set up a 9V adapter, however, we are working on installing a LiPo adapter instead. 🫡
 
