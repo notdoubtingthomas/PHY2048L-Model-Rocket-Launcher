@@ -10,7 +10,7 @@ And here is the final product! 📝
 
 https://github.com/user-attachments/assets/fadab98b-7fe3-40ce-be11-cd6008f9aae6
 
-For our model rocket, we used an Estes Der Red Max rocket paired with Estes B4-4 engines. 
+For our model rocket, we used an Estes Der Red Max rocket paired with Estes B4-4 engines 🚀.
 
 We had previously used an Estes Alpha III and Estes C6-5 engines - but we lost the rocket twice because of the incredible height it gained 😅.
 
