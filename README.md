@@ -5,6 +5,7 @@ Hi! Welcome to our model rocket launcher repo page! 👋
 When our Physics with Calculus 1 professor assigned our class what would be our final project for the lab section of the course, we eagerly, and pretty quickly, came up with the idea to launch a model rocket with a custom-made launcher!
 
 Over the next few months, we worked hard on our project: 
+
 And here is the final product! 📝
 
 https://github.com/user-attachments/assets/fadab98b-7fe3-40ce-be11-cd6008f9aae6
