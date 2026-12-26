@@ -1,6 +1,6 @@
 # PHY2048L | Model Rocket Launcher 🚀
 
-Welcome to our model rocket launcher repo page! 👋
+Hi! Welcome to our model rocket launcher repo page! 👋
 
 When our Physics with Calculus 1 professor told the class about our final project, we eagerly, and pretty quickly, came up with the idea to launch a model rocket with a custom-made launcher!
 
