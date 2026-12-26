@@ -1,8 +1,8 @@
-# PHY2048L | Model Rocket Launcher
+# PHY2048L | Model Rocket Launcher 🚀
 
-Welcome to our model rocket launcher repo page! 🚀
+Welcome to our model rocket launcher repo page! 👋
 
-When our Physics with Calculus 1 professor told the class about our final project, we eagerly, and pretty quickly, came up with the idea to launch a model rocket with a custom-made launcher.
+When our Physics with Calculus 1 professor told the class about our final project, we eagerly, and pretty quickly, came up with the idea to launch a model rocket with a custom-made launcher!
 
 Over the next few months, we worked hard on our project: 
 And here is the final product! 📝
@@ -23,4 +23,5 @@ On the back side of the launcher, we originally set up a 9V adapter, however, we
 This is the culmination of several months of hard work and we couldn't be prouder of the end product! Enjoy!
 
 Made by Susel Munoz, Amanda Garcell, Vanesa Ramirez, and Thomas Lilchin with much love.
+
 Thank you to Rene Martinez-Celorio, Erick Licona, and everyone else who helped make this project possible. 
