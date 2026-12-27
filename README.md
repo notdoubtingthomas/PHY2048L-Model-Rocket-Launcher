@@ -27,4 +27,4 @@ This is the culmination of several months of hard work and we couldn't be proude
 
 Made by Susel Munoz, Amanda Garcell, Vanesa Ramirez, and Thomas Lilchin with much love! ✌️
 
-Thank you to Rene Martinez-Celorio, Erick Licona, and everyone else who helped make this project possible. 
+Thank you to Professor Rene Martinez-Celorio, Erick Licona, and everyone else who helped make this project possible. 
